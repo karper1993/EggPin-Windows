@@ -14,6 +14,10 @@ Met dit optionele hulpprogramma kun je op je laptop een EggPin-terminal kiezen, 
 4. Kies de terminal op je laptop. Vergelijk bij de eerste verbinding alle zes groepen van de vingerafdruk op beide schermen. Stop als ze verschillen. Voer de EggPin-beheercode alleen in het lokale programma in.
 5. Bevestig wijzigingen op de terminal. Voor prijslijsten per soort is EggPin 0.10.0 of hoger nodig. Log na gebruik uit. De historie blijft op de terminal. Beveilig zelf eventuele CSV-exports.
 
+Bij meerdere soorten controleert EggPin een handmatig bedrag niet tegen de prijslijst. Gebruik aantallen per soort voor de prijscontrole en staffelkorting. De grens voor bevestiging van een hoog bedrag blijft gelden.
+
+Wil je ook zonder ingeschakelde laptop een archief bijhouden? Gebruik dan de optionele [EggPin Server voor een eigen Linux-VM](https://github.com/karper1993/EggPin-Server). De terminal stuurt rechtstreeks naar je server. Met **Eigen EggPin-server openen** open je vanuit Windows het webarchief.
+
 ## English
 
 Use this optional Windows helper to select a terminal, review payments and sales totals, and propose price changes. EggPin works independently without a central server.
@@ -23,6 +27,10 @@ Use this optional Windows helper to select a terminal, review payments and sales
 3. Connect both devices to the same trusted Wi-Fi. In **Admin → Laptop via Wi-Fi**, give each terminal a distinct name and enable access.
 4. Select the terminal and compare all six fingerprint groups on both screens on first connection. Stop if they differ. Enter the EggPin admin code only in the local helper.
 5. Confirm changes on the terminal. Price lists by egg type require EggPin 0.10.0 or later. Sign out after use. Payment history stays on the terminal. Protect any CSV files you export.
+
+With multiple egg types, manually entered amounts are not checked against a price list. Enter quantities per type for price checks and volume discounts. The high-amount confirmation limit remains active.
+
+The optional [EggPin Server for your own Linux VM](https://github.com/karper1993/EggPin-Server) archives sales even when your laptop is off. The terminal contacts your server directly. Choose **Open your EggPin server** to open its web interface from Windows.
 
 ### Gebruik / Usage
 
